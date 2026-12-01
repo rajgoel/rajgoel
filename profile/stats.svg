@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Asvin Goel&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 1005, Total Commits  : 23966, Total PRs: 37, Total Issues: 103, Total Discussions Answered: 12</desc>
+        <desc id="descId">Total Stars Earned: 1005, Total Commits  : 23974, Total PRs: 37, Total Issues: 103, Total Discussions Answered: 12</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 53.19164354290366;
+        stroke-dashoffset: 51.02282638782041;
       }
     }
   
